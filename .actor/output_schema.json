@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU Legal & VAT Enriched Contacts",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "EU Legal Contacts Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

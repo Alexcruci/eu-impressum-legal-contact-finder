@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-impressum-legal-contact-finder",
+  "title": "EU Impressum, Legal Page & VAT Contact Finder",
+  "description": "Fast HTTP/Cheerio B2B enricher for European markets (DE, AT, CH, IT, FR, ES, NL, UK). Automatically discovers /impressum, /imprint, /note-legali, /mentions-legales & /contact pages to extract EU VAT/P.IVA/USt-IdNr numbers, registry IDs (HRB/REA/SIRET), ranked emails, phones, and social links.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "./Dockerfile"
+}

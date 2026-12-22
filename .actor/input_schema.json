@@ -1,0 +1,30 @@
+{
+  "title": "EU Impressum, Legal Page & VAT Contact Finder Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Company Website URLs",
+      "type": "array",
+      "description": "List of European company domains or URLs to scan for Impressum/Legal pages, VAT IDs, registration numbers, and verified direct emails.",
+      "editor": "stringList",
+      "default": ["https://alexcruci.github.io/agentforge/"],
+      "prefill": ["https://alexcruci.github.io/agentforge/"]
+    },
+    "concurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutSecs": {
+      "title": "Request Timeout (seconds)",
+      "type": "integer",
+      "default": 10,
+      "minimum": 3,
+      "maximum": 30
+    }
+  },
+  "required": ["urls"]
+}
